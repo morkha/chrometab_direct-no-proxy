@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "Direct Tab | اینترنت مستقیم",
+  "version": "1.0.0",
+  "description": "Open the current web page in an isolated proxy-free Chrome window without changing the Windows proxy.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAphrCiZS4UoLyHfHIgWMjITHytPfSdxjHQy9t/87yqEvZLG+2zszVv/ayoSkmb/IfG8rqQyQr2cfMLs4JizRLaYQZtRk5aMP5AwfemJl7/9wqTwtCWYwMg49k7gwi4Kj0T8P+7abssci7sxiqPc+P5Y3ftyF15/GTiqmNX5rlphSdaVYUvg10nqrLUmMtyQ4r8m1/qym3z1TxPQdp/jGumzGm9QethpC90QO/iE43gmJyyz49UmDWuYFGxO2Mnt6GN0TURQkBe1HSYonQQnD+zbGl7XvORnZpgDvIjrHg5nQgW/V736uhu8N9puwImRlR3Pzrb9tP9eJZQNnnM+SlqQIDAQAB",
+  "permissions": [
+    "activeTab",
+    "nativeMessaging"
+  ],
+  "action": {
+    "default_title": "باز کردن صفحه فعلی بدون پروکسی",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_page": "options.html",
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+D"
+      }
+    }
+  }
+}
